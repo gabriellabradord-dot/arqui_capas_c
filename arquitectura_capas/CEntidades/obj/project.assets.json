@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/home/gabriel/Proyectos/c#/arquitectura_capas/CEntidades/CEntidades.csproj",
+      "projectUniqueName": "/home/gabriel/Proyectos/c#/arqui_capas_c/arquitectura_capas/CEntidades/CEntidades.csproj",
       "projectName": "CEntidades",
-      "projectPath": "/home/gabriel/Proyectos/c#/arquitectura_capas/CEntidades/CEntidades.csproj",
+      "projectPath": "/home/gabriel/Proyectos/c#/arqui_capas_c/arquitectura_capas/CEntidades/CEntidades.csproj",
       "packagesPath": "/home/gabriel/.nuget/packages/",
-      "outputPath": "/home/gabriel/Proyectos/c#/arquitectura_capas/CEntidades/obj/",
+      "outputPath": "/home/gabriel/Proyectos/c#/arqui_capas_c/arquitectura_capas/CEntidades/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "/home/gabriel/.nuget/NuGet/NuGet.Config"

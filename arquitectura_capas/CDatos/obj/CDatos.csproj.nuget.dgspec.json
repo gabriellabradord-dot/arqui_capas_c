@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "/home/gabriel/Proyectos/c#/arquitectura_capas/CDatos/CDatos.csproj": {}
+    "/home/gabriel/Proyectos/c#/arqui_capas_c/arquitectura_capas/CDatos/CDatos.csproj": {}
   },
   "projects": {
-    "/home/gabriel/Proyectos/c#/arquitectura_capas/CDatos/CDatos.csproj": {
+    "/home/gabriel/Proyectos/c#/arqui_capas_c/arquitectura_capas/CDatos/CDatos.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/home/gabriel/Proyectos/c#/arquitectura_capas/CDatos/CDatos.csproj",
+        "projectUniqueName": "/home/gabriel/Proyectos/c#/arqui_capas_c/arquitectura_capas/CDatos/CDatos.csproj",
         "projectName": "CDatos",
-        "projectPath": "/home/gabriel/Proyectos/c#/arquitectura_capas/CDatos/CDatos.csproj",
+        "projectPath": "/home/gabriel/Proyectos/c#/arqui_capas_c/arquitectura_capas/CDatos/CDatos.csproj",
         "packagesPath": "/home/gabriel/.nuget/packages/",
-        "outputPath": "/home/gabriel/Proyectos/c#/arquitectura_capas/CDatos/obj/",
+        "outputPath": "/home/gabriel/Proyectos/c#/arqui_capas_c/arquitectura_capas/CDatos/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "/home/gabriel/.nuget/NuGet/NuGet.Config"
@@ -27,8 +27,8 @@
             "framework": "net10.0",
             "targetAlias": "net10.0",
             "projectReferences": {
-              "/home/gabriel/Proyectos/c#/arquitectura_capas/CEntidades/CEntidades.csproj": {
-                "projectPath": "/home/gabriel/Proyectos/c#/arquitectura_capas/CEntidades/CEntidades.csproj"
+              "/home/gabriel/Proyectos/c#/arqui_capas_c/arquitectura_capas/CEntidades/CEntidades.csproj": {
+                "projectPath": "/home/gabriel/Proyectos/c#/arqui_capas_c/arquitectura_capas/CEntidades/CEntidades.csproj"
               }
             }
           }
@@ -349,14 +349,14 @@
         }
       }
     },
-    "/home/gabriel/Proyectos/c#/arquitectura_capas/CEntidades/CEntidades.csproj": {
+    "/home/gabriel/Proyectos/c#/arqui_capas_c/arquitectura_capas/CEntidades/CEntidades.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/home/gabriel/Proyectos/c#/arquitectura_capas/CEntidades/CEntidades.csproj",
+        "projectUniqueName": "/home/gabriel/Proyectos/c#/arqui_capas_c/arquitectura_capas/CEntidades/CEntidades.csproj",
         "projectName": "CEntidades",
-        "projectPath": "/home/gabriel/Proyectos/c#/arquitectura_capas/CEntidades/CEntidades.csproj",
+        "projectPath": "/home/gabriel/Proyectos/c#/arqui_capas_c/arquitectura_capas/CEntidades/CEntidades.csproj",
         "packagesPath": "/home/gabriel/.nuget/packages/",
-        "outputPath": "/home/gabriel/Proyectos/c#/arquitectura_capas/CEntidades/obj/",
+        "outputPath": "/home/gabriel/Proyectos/c#/arqui_capas_c/arquitectura_capas/CEntidades/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "/home/gabriel/.nuget/NuGet/NuGet.Config"

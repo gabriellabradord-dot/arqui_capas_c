@@ -1265,11 +1265,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/home/gabriel/Proyectos/c#/arquitectura_capas/CReglas/CReglas.csproj",
+      "projectUniqueName": "/home/gabriel/Proyectos/c#/arqui_capas_c/arquitectura_capas/CReglas/CReglas.csproj",
       "projectName": "CReglas",
-      "projectPath": "/home/gabriel/Proyectos/c#/arquitectura_capas/CReglas/CReglas.csproj",
+      "projectPath": "/home/gabriel/Proyectos/c#/arqui_capas_c/arquitectura_capas/CReglas/CReglas.csproj",
       "packagesPath": "/home/gabriel/.nuget/packages/",
-      "outputPath": "/home/gabriel/Proyectos/c#/arquitectura_capas/CReglas/obj/",
+      "outputPath": "/home/gabriel/Proyectos/c#/arqui_capas_c/arquitectura_capas/CReglas/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "/home/gabriel/.nuget/NuGet/NuGet.Config"
@@ -1285,11 +1285,11 @@
           "framework": "net10.0",
           "targetAlias": "net10.0",
           "projectReferences": {
-            "/home/gabriel/Proyectos/c#/arquitectura_capas/CDatos/CDatos.csproj": {
-              "projectPath": "/home/gabriel/Proyectos/c#/arquitectura_capas/CDatos/CDatos.csproj"
+            "/home/gabriel/Proyectos/c#/arqui_capas_c/arquitectura_capas/CDatos/CDatos.csproj": {
+              "projectPath": "/home/gabriel/Proyectos/c#/arqui_capas_c/arquitectura_capas/CDatos/CDatos.csproj"
             },
-            "/home/gabriel/Proyectos/c#/arquitectura_capas/CEntidades/CEntidades.csproj": {
-              "projectPath": "/home/gabriel/Proyectos/c#/arquitectura_capas/CEntidades/CEntidades.csproj"
+            "/home/gabriel/Proyectos/c#/arqui_capas_c/arquitectura_capas/CEntidades/CEntidades.csproj": {
+              "projectPath": "/home/gabriel/Proyectos/c#/arqui_capas_c/arquitectura_capas/CEntidades/CEntidades.csproj"
             }
           }
         }

@@ -12,77 +12,77 @@ build_property.EntryPointFilePath =
 build_property._SupportedPlatformList = Linux,macOS,Windows
 build_property.RootNamespace = CPresentacion
 build_property.RootNamespace = CPresentacion
-build_property.ProjectDir = /home/gabriel/Proyectos/c#/arquitectura_capas/CPresentacion/
+build_property.ProjectDir = /home/gabriel/Proyectos/c#/arqui_capas_c/arquitectura_capas/CPresentacion/
 build_property.EnableComHosting = 
 build_property.EnableGeneratedComInterfaceComImportInterop = 
 build_property.RazorLangVersion = 10.0
 build_property.SupportLocalizedComponentNames = 
 build_property.GenerateRazorMetadataSourceChecksumAttributes = 
-build_property.MSBuildProjectDirectory = /home/gabriel/Proyectos/c#/arquitectura_capas/CPresentacion
+build_property.MSBuildProjectDirectory = /home/gabriel/Proyectos/c#/arqui_capas_c/arquitectura_capas/CPresentacion
 build_property._RazorSourceGeneratorDebug = 
 build_property.EffectiveAnalysisLevelStyle = 10.0
 build_property.EnableCodeStyleSeverity = 
 
-[/home/gabriel/Proyectos/c\#/arquitectura_capas/CPresentacion/Pages/Citas/Create.cshtml]
+[/home/gabriel/Proyectos/c\#/arqui_capas_c/arquitectura_capas/CPresentacion/Pages/Citas/Create.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXMvQ2l0YXMvQ3JlYXRlLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[/home/gabriel/Proyectos/c\#/arquitectura_capas/CPresentacion/Pages/Citas/Edit.cshtml]
+[/home/gabriel/Proyectos/c\#/arqui_capas_c/arquitectura_capas/CPresentacion/Pages/Citas/Edit.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXMvQ2l0YXMvRWRpdC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[/home/gabriel/Proyectos/c\#/arquitectura_capas/CPresentacion/Pages/Citas/Index.cshtml]
+[/home/gabriel/Proyectos/c\#/arqui_capas_c/arquitectura_capas/CPresentacion/Pages/Citas/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXMvQ2l0YXMvSW5kZXguY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[/home/gabriel/Proyectos/c\#/arquitectura_capas/CPresentacion/Pages/Error.cshtml]
+[/home/gabriel/Proyectos/c\#/arqui_capas_c/arquitectura_capas/CPresentacion/Pages/Error.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXMvRXJyb3IuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[/home/gabriel/Proyectos/c\#/arquitectura_capas/CPresentacion/Pages/Index.cshtml]
+[/home/gabriel/Proyectos/c\#/arqui_capas_c/arquitectura_capas/CPresentacion/Pages/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXMvSW5kZXguY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[/home/gabriel/Proyectos/c\#/arquitectura_capas/CPresentacion/Pages/Medicos/Create.cshtml]
+[/home/gabriel/Proyectos/c\#/arqui_capas_c/arquitectura_capas/CPresentacion/Pages/Medicos/Create.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXMvTWVkaWNvcy9DcmVhdGUuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[/home/gabriel/Proyectos/c\#/arquitectura_capas/CPresentacion/Pages/Medicos/Edit.cshtml]
+[/home/gabriel/Proyectos/c\#/arqui_capas_c/arquitectura_capas/CPresentacion/Pages/Medicos/Edit.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXMvTWVkaWNvcy9FZGl0LmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[/home/gabriel/Proyectos/c\#/arquitectura_capas/CPresentacion/Pages/Medicos/Index.cshtml]
+[/home/gabriel/Proyectos/c\#/arqui_capas_c/arquitectura_capas/CPresentacion/Pages/Medicos/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXMvTWVkaWNvcy9JbmRleC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[/home/gabriel/Proyectos/c\#/arquitectura_capas/CPresentacion/Pages/Pacientes/Create.cshtml]
+[/home/gabriel/Proyectos/c\#/arqui_capas_c/arquitectura_capas/CPresentacion/Pages/Pacientes/Create.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXMvUGFjaWVudGVzL0NyZWF0ZS5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[/home/gabriel/Proyectos/c\#/arquitectura_capas/CPresentacion/Pages/Pacientes/Edit.cshtml]
+[/home/gabriel/Proyectos/c\#/arqui_capas_c/arquitectura_capas/CPresentacion/Pages/Pacientes/Edit.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXMvUGFjaWVudGVzL0VkaXQuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[/home/gabriel/Proyectos/c\#/arquitectura_capas/CPresentacion/Pages/Pacientes/Index.cshtml]
+[/home/gabriel/Proyectos/c\#/arqui_capas_c/arquitectura_capas/CPresentacion/Pages/Pacientes/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXMvUGFjaWVudGVzL0luZGV4LmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[/home/gabriel/Proyectos/c\#/arquitectura_capas/CPresentacion/Pages/Privacy.cshtml]
+[/home/gabriel/Proyectos/c\#/arqui_capas_c/arquitectura_capas/CPresentacion/Pages/Privacy.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXMvUHJpdmFjeS5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[/home/gabriel/Proyectos/c\#/arquitectura_capas/CPresentacion/Pages/Shared/_ValidationScriptsPartial.cshtml]
+[/home/gabriel/Proyectos/c\#/arqui_capas_c/arquitectura_capas/CPresentacion/Pages/Shared/_ValidationScriptsPartial.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXMvU2hhcmVkL19WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[/home/gabriel/Proyectos/c\#/arquitectura_capas/CPresentacion/Pages/_ViewImports.cshtml]
+[/home/gabriel/Proyectos/c\#/arqui_capas_c/arquitectura_capas/CPresentacion/Pages/_ViewImports.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXMvX1ZpZXdJbXBvcnRzLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[/home/gabriel/Proyectos/c\#/arquitectura_capas/CPresentacion/Pages/_ViewStart.cshtml]
+[/home/gabriel/Proyectos/c\#/arqui_capas_c/arquitectura_capas/CPresentacion/Pages/_ViewStart.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXMvX1ZpZXdTdGFydC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[/home/gabriel/Proyectos/c\#/arquitectura_capas/CPresentacion/Pages/Shared/_Layout.cshtml]
+[/home/gabriel/Proyectos/c\#/arqui_capas_c/arquitectura_capas/CPresentacion/Pages/Shared/_Layout.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXMvU2hhcmVkL19MYXlvdXQuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = b-cvmwfw3rxx
