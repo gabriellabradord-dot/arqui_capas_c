@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "S2BFKxbJxWo=",
+  "dgSpecHash": "208IKB32wUY=",
   "success": true,
-  "projectFilePath": "/home/gabriel/Proyectos/arquitectura_capas/CReglas/CReglas.csproj",
+  "projectFilePath": "/home/gabriel/Proyectos/c#/arquitectura_capas/CReglas/CReglas.csproj",
   "expectedPackageFiles": [
     "/home/gabriel/.nuget/packages/microsoft.bcl.cryptography/9.0.21/microsoft.bcl.cryptography.9.0.21.nupkg.sha512",
     "/home/gabriel/.nuget/packages/microsoft.data.sqlclient/7.1.2/microsoft.data.sqlclient.7.1.2.nupkg.sha512",

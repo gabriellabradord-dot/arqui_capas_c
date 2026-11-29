@@ -1,0 +1,6 @@
+#1.secreto de la base
+.env
+**/bin/
+**/obj/
+#2.claves filtradas
+appsettings.json

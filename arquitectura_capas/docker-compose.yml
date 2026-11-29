@@ -1,0 +1,14 @@
+services:
+    db:
+        image: mcr.microsoft.com/mssql/server:2022-latest
+        container_name: hospital_sqlserver
+        ports:
+            - "127.0.0.1:1433:1433"
+        environment:
+            - MSSQL_SA_PASSWORD=${SA_PASSWORD}
+            - ACCEPT_EULA=Y
+        mem_limit: 2g
+        volumes:
+            - hospital_mssql:/var/opt/mssql
+volumes:
+    hospital_mssql:

@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "targets": {
     "net10.0": {
       "Microsoft.Bcl.Cryptography/9.0.21": {
@@ -831,11 +831,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/home/gabriel/Proyectos/arquitectura_capas/CPresentacion/CPresentacion.csproj",
+      "projectUniqueName": "/home/gabriel/Proyectos/c#/arquitectura_capas/CPresentacion/CPresentacion.csproj",
       "projectName": "CPresentacion",
-      "projectPath": "/home/gabriel/Proyectos/arquitectura_capas/CPresentacion/CPresentacion.csproj",
+      "projectPath": "/home/gabriel/Proyectos/c#/arquitectura_capas/CPresentacion/CPresentacion.csproj",
       "packagesPath": "/home/gabriel/.nuget/packages/",
-      "outputPath": "/home/gabriel/Proyectos/arquitectura_capas/CPresentacion/obj/",
+      "outputPath": "/home/gabriel/Proyectos/c#/arquitectura_capas/CPresentacion/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "/home/gabriel/.nuget/NuGet/NuGet.Config"
@@ -848,13 +848,14 @@
       },
       "frameworks": {
         "net10.0": {
+          "framework": "net10.0",
           "targetAlias": "net10.0",
           "projectReferences": {
-            "/home/gabriel/Proyectos/arquitectura_capas/CEntidades/CEntidades.csproj": {
-              "projectPath": "/home/gabriel/Proyectos/arquitectura_capas/CEntidades/CEntidades.csproj"
+            "/home/gabriel/Proyectos/c#/arquitectura_capas/CEntidades/CEntidades.csproj": {
+              "projectPath": "/home/gabriel/Proyectos/c#/arquitectura_capas/CEntidades/CEntidades.csproj"
             },
-            "/home/gabriel/Proyectos/arquitectura_capas/CReglas/CReglas.csproj": {
-              "projectPath": "/home/gabriel/Proyectos/arquitectura_capas/CReglas/CReglas.csproj"
+            "/home/gabriel/Proyectos/c#/arquitectura_capas/CReglas/CReglas.csproj": {
+              "projectPath": "/home/gabriel/Proyectos/c#/arquitectura_capas/CReglas/CReglas.csproj"
             }
           }
         }
@@ -869,10 +870,11 @@
         "auditLevel": "low",
         "auditMode": "all"
       },
-      "SdkAnalysisLevel": "10.0.100"
+      "SdkAnalysisLevel": "10.0.400"
     },
     "frameworks": {
       "net10.0": {
+        "framework": "net10.0",
         "targetAlias": "net10.0",
         "imports": [
           "net461",
@@ -893,7 +895,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/10.0.114/PortableRuntimeIdentifierGraph.json",
+        "runtimeIdentifierGraphPath": "/home/gabriel/.local/share/dotnetup/dotnet/sdk/10.0.404/PortableRuntimeIdentifierGraph.json",
         "packagesToPrune": {
           "Microsoft.AspNetCore": "(,10.0.32767]",
           "Microsoft.AspNetCore.Antiforgery": "(,10.0.32767]",
